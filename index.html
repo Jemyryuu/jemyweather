@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jemy Weather - Futuristic Forecast</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="background-grid"></div>
+        <div class="neural-network"></div>
+        
+        <header class="app-header">
+            <div class="logo">
+                <i class="fas fa-satellite-dish"></i>
+                <span>JEMY'S WEATHER</span>
+            </div>
+            <div class="location-display">
+                <i class="fas fa-map-marker-alt"></i>
+                <span id="location">Loading...</span>
+            </div>
+        </header>
+
+        <main class="weather-display">
+            <div class="current-weather">
+                <div class="temp-display">
+                    <div class="temp-value" id="current-temp">--</div>
+                    <div class="temp-unit">°C</div>
+                </div>
+                <div class="weather-info">
+                    <div class="weather-icon" id="weather-icon">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <div class="weather-description" id="weather-desc">Loading...</div>
+                </div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-card">
+                    <i class="fas fa-eye"></i>
+                    <span class="label">Visibility</span>
+                    <span class="value" id="visibility">-- km</span>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-tint"></i>
+                    <span class="label">Humidity</span>
+                    <span class="value" id="humidity">--%</span>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-wind"></i>
+                    <span class="label">Wind</span>
+                    <span class="value" id="wind-speed">-- km/h</span>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-compress-arrows-alt"></i>
+                    <span class="label">Pressure</span>
+                    <span class="value" id="pressure">-- hPa</span>
+                </div>
+            </div>
+
+            <div class="forecast-section">
+                <h3>5-Day Forecast</h3>
+                <div class="forecast-container" id="forecast-container">
+                    <!-- Forecast items will be populated by JavaScript -->
+                </div>
+            </div>
+        </main>
+
+        <div class="search-section">
+            <div class="search-container">
+                <input type="text" id="city-search" placeholder="Enter city name..." class="search-input">
+                <button id="search-btn" class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="loading-overlay" id="loading-overlay">
+            <div class="loading-spinner"></div>
+            <p>Scanning atmospheric data...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
